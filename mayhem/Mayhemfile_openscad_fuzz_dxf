@@ -1,0 +1,11 @@
+project: savantenvs/openscad
+target: openscad_fuzz_dxf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/openscad_fuzz_dxf/testsuite
+cmds:
+  - cmd: /mayhem/openscad_fuzz_dxf
+    libfuzzer: true
+    # Upstream seeds exceed libFuzzer's 8192-byte default cap (largest seed 17193 B, 29 seeds over the cap); raise it so they reach the parser whole.
+    max_length: 65536
+    timeout: 5
