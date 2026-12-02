@@ -1,0 +1,6 @@
+# Build outputs never enter the build context; the full source incl. .git does.
+build/
+build-fuzz/
+build-tests/
+openscad_fuzz_*
+crash-*

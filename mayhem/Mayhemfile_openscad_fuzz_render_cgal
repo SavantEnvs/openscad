@@ -1,0 +1,9 @@
+project: savantenvs/openscad
+target: openscad_fuzz_render_cgal
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/openscad_fuzz_render_cgal/testsuite
+cmds:
+  - cmd: /mayhem/openscad_fuzz_render_cgal
+    libfuzzer: true
+    timeout: 20

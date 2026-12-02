@@ -1,0 +1,9 @@
+project: savantenvs/openscad
+target: openscad_fuzz_surface_dat
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/openscad_fuzz_surface_dat/testsuite
+cmds:
+  - cmd: /mayhem/openscad_fuzz_surface_dat
+    libfuzzer: true
+    timeout: 10
