@@ -1,0 +1,9 @@
+project: savantenvs/openscad
+target: openscad_fuzz_svg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/openscad_fuzz_svg/testsuite
+cmds:
+  - cmd: /mayhem/openscad_fuzz_svg
+    libfuzzer: true
+    timeout: 5
